@@ -1,0 +1,1 @@
+export const API_BASE_URL = "https://ict251-activity-7-sy7y.onrender.com";
